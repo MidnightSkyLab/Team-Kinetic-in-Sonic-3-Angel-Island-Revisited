@@ -1,4 +1,13 @@
 # Changelog
+# Version 1.12 (8/9/2026)
+## Ice Platforms
+- Player can no longer take damage when hitting the ceiling on an ice platform
+  - This was a problem in the beginning of Hydrocity Zone 2 where players could accidently kill themselves when spawning platforms in tight spaces.
+
+## Bugfixes
+- Fixed softlock in Hydrocity Zone 2 after standing on ice platforms when act 1 ends. (Hopefully)
+- Fixed a bug where you could clip through the floor while standing on ice platforms after beating Carnival Night Zone 1's boss
+
 # Version 1.11 (8/4/2026)
 ## General
 - Removed "Shield Abilities"
@@ -14,7 +23,6 @@
   - I forgot to apply the 36 index rule to those sprites. Whoops!
 
 # Version 1.10 (7/31/2026)
-
 ## General
 - Removed DEMO from Team Kinetic
   - I think I'm at a point where I shouldn't be calling this a demo, and the characters will come up one by one when they are good and ready.
