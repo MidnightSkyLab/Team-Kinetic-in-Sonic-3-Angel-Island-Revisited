@@ -1,4 +1,26 @@
 # Changelog
+# Version 2.0 (12/5/2026)
+## General
+- Added Whirl the Ram as a playable character
+  - Whirl the Ram joins in the game! Make use of his aero-dynamic abilities!
+  - Propeller Fly (Double-Jump) = jump up high in the sky and slowly fall while spinning!
+  - Tornado Drill (Jump+Down or Jump while in Propeller Fly) = drill down at high speed while destroying anything below. Destroy objects to perform another Propeller Fly or Tornado Drill!
+  - Tornado Twist (Jump+Up during Propeller Fly) = Gain a small height boost and cancel out your propeller fly! You can also deflect projectiles with perfect timing! Can be turned on and off through options.
+  - Alternate palette options: SRB2, Cloudy, Spyro, Blake, Skip, Flare, & Veph.
+- Remove Telezza support
+  - Because the mod has been cancelled for a long time, I felt like doing support for the mod is very pointless. And consider how my experiences with trying to make the mod compatible with a ECF character, it's not worth it for me. However, I am leaving the wall dash sprites in the sprite sheets in case a hypothetical peel out sprite mod for ECF comes out.
+- Added support for the Twirl and Fall animations
+  - I've decided that I will give support to any mods that ECF supports.
+ 
+# Dirk changes #
+- Re organized base normal and super sprite sheets.
+  - Dirk's sprite sheets were awfully messy, and I wanted to reorganize them for better animations. This should hopefully fix some animation box and offset issues that were easy to overlook.
+- Made Ice Platforms on by default.
+  - Because Dirk no longer supports the Telezza mod, making the ice platforms option be on by default would be a good idea again. Just be aware in case anything breaks while playing other mods.
+- Renamed alternate palettes for easier reference recognition.
+  - People who have never played Sonic Robo Blast 2 and the addons the community has will never guess what Dirk's alternate palettes are referencing. SRB2, Irish, Falco Lombardi, Inazuma, and Iclyn. Winter has also been replaced with a Willo alternate palette.
+-
+
 # Version 1.12 (8/9/2026)
 ## Ice Platforms
 - Player can no longer take damage when hitting the ceiling on an ice platform
