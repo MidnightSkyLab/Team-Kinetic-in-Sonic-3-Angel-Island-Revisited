@@ -1,4 +1,9 @@
 # Changelog
+# Version 2.0.1 (12/5/2026)
+## Dirk
+## Bugfixes
+- Fixed Super Dirk's idle animation and look up sprites
+
 # Version 2.0 (12/5/2026)
 ## General
 - Added Whirl the Ram as a playable character
