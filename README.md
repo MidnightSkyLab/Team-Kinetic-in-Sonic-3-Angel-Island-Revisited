@@ -1,4 +1,15 @@
 # Changelog
+# Version 2.0.2 (12/6/2026)
+## General
+- Made the addon work for Sonic 3 AIR's v26.03.28.0 Stable Build
+  - base() was unnecessary for the entire addon. it's just base.*insert function here&() but simplified. Which prevented people from using this mod with the stable build. This mod should work with the latest stable build now.
+- Updated Discord RPC icons
+
+# Whirl changes
+- Added shine to his holding on sprites
+- Enemies can now be destroyed with Tornado Twist.
+  - Whoops lol.
+
 # Version 2.0.1 (12/5/2026)
 ## Dirk
 ## Bugfixes
