@@ -1,4 +1,19 @@
 # Changelog
+# Version 2.0.3 (12/11/2026)
+## General
+- Removed patch numbers from the mod version descriptions.
+  - God forbid I screw up forgetting to change the patch version number every time I update this.
+- Whirl: Tornado Drill no longer uses the jump button alone when in propeller fly.
+  - This was done to prevent accidental button presses. Tornado Drill can now only be used if both jump and down buttons are pressed.
+- Whirl: Removed Tornado Twist toggable.
+## Bugfixes
+- General: Fix an issue where abilities don't get completely cancelled out.
+  - Dirk and Whirl's ability physics get thrown out the window when interacting with objects like Carnival Night's bumpers.
+- General: Ending screen animations are now properly looped.
+- Dirk: Fixed an issue where ice surf will be locked out if used once if platforms option is turned off.
+- Dirk: Fixed an issue where Hyper Dirk can surf indefinitely and not three times the original duration.
+- Whirl: Fixed mod icon and life hud not using Whirl's actual palette colors.
+
 # Version 2.0.2 (12/6/2026)
 ## General
 - Made the addon work for Sonic 3 AIR's v26.03.28.0 Stable Build
