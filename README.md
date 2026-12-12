@@ -1,4 +1,9 @@
 # Changelog
+# Version 2.0.4 (12/12/2026)
+## Bugfixes
+- Lowered the SRB2 sounds
+  - Really short patch I know, but I forgot to do this ever since I noticed it.
+
 # Version 2.0.3 (12/11/2026)
 ## General
 - Removed patch numbers from the mod version descriptions.
